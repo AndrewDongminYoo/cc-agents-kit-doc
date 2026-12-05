@@ -7,8 +7,8 @@ cli:
 plugins:
   sources:
     - id: trunk
-      ref: v1.11.0
-      uri: https://github.com/trunk-io/plugins
+      ref: v1.11.0-fork.4
+      uri: https://github.com/AndrewDongminYoo/trunk-plugins
 # Many linters and tools depend on runtimes - configure them here. (https://docs.trunk.io/runtimes)
 runtimes:
   enabled:
@@ -21,6 +21,7 @@ lint:
       commands:
         - name: upgrade
           enabled: true
+          cache_results: false
   disabled:
     # it runs `oxlint --format`
     - oxlint
@@ -30,7 +31,7 @@ lint:
     - git-diff-check
     - osv-scanner@2.7.1
     - pinact@4.1.1!
-    - prettier@3.10.1
+    - prettier@3.10.2
 actions:
   definitions:
     - id: project-quality-pre-push
