@@ -185,7 +185,7 @@ const sharedPlugins = {
   "guard-hooks": {
     id: "guard-hooks",
     number: "01",
-    version: "0.6.3",
+    version: "0.6.4",
     type: "hooks",
     count: 9,
     contents: [
@@ -203,7 +203,7 @@ const sharedPlugins = {
   "context-handoff": {
     id: "context-handoff",
     number: "02",
-    version: "0.3.4",
+    version: "0.3.5",
     type: "skills",
     count: 8,
     contents: [
@@ -221,7 +221,7 @@ const sharedPlugins = {
   "repo-gate": {
     id: "repo-gate",
     number: "03",
-    version: "0.2.17",
+    version: "0.2.22",
     type: "skills",
     count: 6,
     contents: [
@@ -259,7 +259,7 @@ const sharedPlugins = {
     id: "reply-language",
     number: "06",
     type: "hooks",
-    version: "0.3.1",
+    version: "0.3.2",
   },
 } as const
 
@@ -277,8 +277,8 @@ function isHookTool(plugin: SharedPlugin, toolId: string): boolean {
 }
 
 export const release = {
-  version: "0.14.1",
-  sha: "9189ddea2f3b3fc7b46e061884c988d70ab1d381",
+  version: "0.14.2",
+  sha: "a7ec2e730aab8f7a9b8cde92309263766f94b024",
   pluginCount: inventory.length,
   skillCount: inventory
     .filter((plugin) => plugin.type === "skills")
