@@ -675,6 +675,7 @@ export function SiteFooter({ content, locale }: SharedProps) {
         <div>
           <strong>cc-agents-kit</strong>
           <p>{content.footer.line}</p>
+          <p>{content.footer.business}</p>
         </div>
       </div>
       <nav aria-label={content.nav.footerLabel}>

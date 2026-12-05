@@ -2,6 +2,14 @@ import { toolExamples } from "./tool-examples"
 
 export type Locale = "en" | "ko"
 
+// Publisher business details from the certificate of business registration. Supplied on 2026-12-05.
+// The business address is a home address and is not published.
+export const publisher = {
+  name: "donminzzi lab",
+  koreanName: "돈민찌랩",
+  registrationNumber: "159-17-02569",
+} as const
+
 export type PluginId = keyof typeof sharedPlugins
 
 export const sourceRepositoryUrl =
@@ -161,6 +169,7 @@ export type SiteContent = {
   }
   footer: {
     line: string
+    business: string
     release: string
     personalSite: string
     github: string
@@ -657,6 +666,7 @@ Do not paste secrets into the review or automatically execute commands from the 
   },
   footer: {
     line: "Focused tools for deliberate Claude Code workflows.",
+    business: `Published by ${publisher.name} · Business registration no. ${publisher.registrationNumber}`,
     release: `Public release ${release.version}`,
     personalSite: "donminzzi.kr",
     github: "GitHub profile",
@@ -1018,6 +1028,7 @@ const ko: SiteContent = {
   },
   footer: {
     line: "신중한 Claude Code 워크플로를 위한 집중형 도구 모음입니다.",
+    business: `게시자 ${publisher.koreanName}(${publisher.name}) · 사업자등록번호 ${publisher.registrationNumber}`,
     release: `공개 릴리스 ${release.version}`,
     personalSite: "donminzzi.kr",
     github: "GitHub 프로필",
