@@ -1,4 +1,4 @@
-import type { Locale } from "./content"
+import { publisher, type Locale } from "./content"
 
 // Owner contact details shown on the trust pages. Supplied on 2026-09-09.
 const owner = {
@@ -55,6 +55,7 @@ const en: readonly SitePage[] = [
         heading: "Who maintains it",
         paragraphs: [
           `I'm ${owner.name} (${owner.koreanName}, also known as ${owner.alias}), and I write and maintain the plugins and this site. I'm a mobile developer working mainly in Flutter and React Native, and I also build developer tooling for AI coding agents. I publish the source code under the GitHub account AndrewDongminYoo.`,
+          `The publisher of cc-agents-kit is ${publisher.name} (${publisher.koreanName}), a sole proprietorship registered in the Republic of Korea under business registration number ${publisher.registrationNumber}. I am its representative.`,
           `The plugin source is licensed under Apache-2.0, with adapted parts that keep their original MIT license. The credits file in the repository lists those parts and their authors.`,
         ],
       },
@@ -76,6 +77,7 @@ const en: readonly SitePage[] = [
         heading: "Maintainer",
         paragraphs: [
           `I'm ${owner.name} (${owner.koreanName}, also known as ${owner.alias}), and I maintain cc-agents-kit and this documentation site.`,
+          `Publisher: ${publisher.name} (${publisher.koreanName}), business registration number ${publisher.registrationNumber}`,
           `Email: ${owner.email}`,
           `Website: ${owner.website}`,
           `GitHub: ${owner.github}`,
@@ -141,6 +143,7 @@ const ko: readonly SitePage[] = [
         heading: "누가 관리하나요",
         paragraphs: [
           `저는 ${owner.koreanName}(${owner.name}, ${owner.alias})이며, 플러그인과 이 사이트를 작성하고 관리합니다. Flutter와 React Native를 주로 다루는 모바일 개발자이며, AI 코딩 에이전트를 위한 개발 도구도 만들고 있습니다. 소스 코드는 제 GitHub 계정 AndrewDongminYoo에 공개하고 있습니다.`,
+          `cc-agents-kit의 게시자는 대한민국에 등록된 개인사업자 ${publisher.koreanName}(${publisher.name})이며, 사업자등록번호는 ${publisher.registrationNumber}입니다. 제가 대표자입니다.`,
           "플러그인 소스는 Apache-2.0 라이선스를 따르며, 일부 가져온 부분은 원래의 MIT 라이선스를 유지합니다. 저장소의 크레딧 파일에 해당 부분과 원작자가 정리되어 있습니다.",
         ],
       },
@@ -162,6 +165,7 @@ const ko: readonly SitePage[] = [
         heading: "관리자",
         paragraphs: [
           `저는 ${owner.koreanName}(${owner.name}, ${owner.alias})이며, cc-agents-kit과 이 문서 사이트를 관리합니다.`,
+          `게시자: ${publisher.koreanName}(${publisher.name}), 사업자등록번호 ${publisher.registrationNumber}`,
           `이메일: ${owner.email}`,
           `웹사이트: ${owner.website}`,
           `GitHub: ${owner.github}`,
