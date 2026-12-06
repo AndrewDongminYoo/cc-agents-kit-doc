@@ -4,7 +4,7 @@ This project builds a bilingual static catalogue that helps developers evaluate 
 
 ## Quick start
 
-Use Node.js 26 from `.node-version` and pnpm 12.3.4 from `package.json`.
+Use Node.js 26 from `.node-version` and pnpm 12.21.0 from `package.json`.
 Install the pinned dependencies and start the Vite development server.
 
 ```bash
